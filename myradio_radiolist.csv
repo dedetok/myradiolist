@@ -33,7 +33,6 @@
 "Indonesia";"Bandung";"RRI Pro 1 Bandung";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/15/9015/rribandungpro1.mp3";"https://rri.co.id/"
 "Indonesia";"Bandung";"RRI Pro 2 Bandung";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/15/9015/rribandungpro2.mp3";"https://rri.co.id/"
 "Indonesia";"Bandung";"RRI Pro 4 Bandung";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/15/9015/rribandungpro4.mp3";"https://rri.co.id/"
-"Indonesia";"Bandung";"Sonora 93.3 FM Bandung";"https://www.sonora.co.id/assets/v2/images/logo-sonora.svg";"https://cast1.my-control-panel.com/proxy/radios17/stream";"https://www.sonora.co.id/"
 "Indonesia";"Bangka Belitung";"RRI Pro 1 Belitung";"https://rri.co.id/favicon.ico";"https://stream-node2.rri.co.id/streaming/20/9020/web-rribelitungpro1.mp3";"https://rri.co.id/"
 "Indonesia";"Banjarmasin";"RRI Pro 1 Banjarmasin";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/19/9019/rribanjarmasinpro1.mp3";"https://rri.co.id/"
 "Indonesia";"Banjarmasin";"RRI Pro 2 Banjarmasin";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/19/9019/rribanjarmasinpro2.mp3";"https://rri.co.id/"
@@ -49,14 +48,13 @@
 "Indonesia";"Bukittinggi";"RRI Pro 2 Bukittinggi";"https://rri.co.id/favicon.ico";"https://stream-node1.rri.co.id/streaming/16/9216/rribkttinggipro2.mp3";"https://rri.co.id/"
 "Indonesia";"Bukittinggi";"RRI Pro 4 Bukittinggi";"https://rri.co.id/favicon.ico";"https://stream-node1.rri.co.id/streaming/16/9216/rribkttinggipro4.mp3";"https://rri.co.id/"
 "Indonesia";"Denpasar";"Hardrock 87.8 FM Denpasar";"https://assets-static.therockinlife.com/wp-content/uploads/2024/12/TRL-LOGO-2024-04-300x300.png";"http://stream.radiojar.com/9k28wsbu5k8uv";"https://therockinlife.com/"
-"Indonesia";"Denpasar";"Menara";"https://cdn.webrad.io/images/logos/radioonline-co-id/menara-bali.png";"https://c1.siar.us:10280/menarafmbali";"https://menara-fm.com/"
+"Indonesia";"Denpasar";"Menara 102.8 FM";"https://cdn.webrad.io/images/logos/radioonline-co-id/menara-bali.png";"https://c1.siar.us:10280/menarafmbali";"https://menara-fm.com/"
 "Indonesia";"Denpasar";"RRI Pro 1";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/21/9021/rridenpasarpro1.mp3";"https://rri.co.id/"
 "Indonesia";"Denpasar";"RRI Pro 2";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/21/9021/rridenpasarpro2.mp3";"https://rri.co.id/"
 "Indonesia";"Denpasar";"RRI Pro 4";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/21/9021/rridenpasarpro4.mp3";"https://rri.co.id/"
-"Indonesia";"Denpasar";"Sonora 98.9 Denpasar";"https://www.sonora.co.id/assets/v2/images/logo-sonora.svg";"https://cast1.my-control-panel.com/proxy/radios12/stream";"https://www.sonora.co.id/"
 "Indonesia";"Jakarta";"V Radio 106.6 FM";"https://radio.rctiplus.com/favicon.ico";"http://202.147.199.100:8000/;";"https://radio.rctiplus.com/"
 "Indonesia";"Jakarta";"Delta Radio 99.1";"https://deltafm.net/_ipx/q_100/img/logo.png";"https://n02-us2.rcs.revma.com/k02rmq48kxcwv?rj-ttl=5&rj-tok=AAABophNnekAlYURz4GXiPseMA&age=21%2B";"https://deltafm.net/"
-"Indonesia";"Jakarta";"Elsinta";"https://elshinta.co.id/images/link1.png";"https://stream-ssl.arenastreaming.com:8000/jakarta";"https://elshinta.co.id/"
+"Indonesia";"Jakarta";"Elsinta 90 FM";"https://elshinta.co.id/images/link1.png";"https://stream-ssl.arenastreaming.com:8000/jakarta";"https://elshinta.co.id/"
 "Indonesia";"Jakarta";"Female Radio 97.9";"https://n03-us2.rcs.revma.com/9thenqqd2ncwv?rj-ttl=5&rj-tok=AAABophhcNYARbxMHHd3o3E7Jg";"https://s1.cloudmu.id/listen/female_radio/radio.mp3";"https://elshinta.co.id/images/link1.png"
 "Indonesia";"Jakarta";"Gen 98.7 FM";"https://gen987fm.com/uploads/themes/Nx60xthemes-logo-small-464629711fcd2e1.png.pagespeed.ic.yHvWlzpMXm.jpg";"https://wz.mari.co.id:1936/web_genfm/genfm/playlist.m3u8";"https://gen987fm.com/"
 "Indonesia";"Jakarta";"Global Radio 88.4";"https://e.sindonews.net/media/2025/d/radio/assets/images/global.svg";"http://202.147.199.98/;?type=http&nocache=1344";"https://global-radio.net/"
@@ -65,135 +63,93 @@
 "Indonesia";"Jakarta";"Jak 101 FM";"https://jak101fm.com/wp-content/uploads/2020/07/logo-Jak.png";"https://wz.mari.co.id:1936/web_jakfm/jakfm/playlist.m3u8";"https://jak101fm.com/"
 "Indonesia";"Jakarta";"Kiss 95.1 FM";"https://kis951fm.com/assets/uploads/photos/2018/03/23/x1550112logo-kis.png.pagespeed.ic.my8VBhlY7E.png";"https://wz.mari.co.id:1936/web_kisfm/kisfm/playlist.m3u8";"https://kis951fm.com/streaming"
 "Indonesia";"Jakarta";"Most 105.8 FM Jakarta";"https://most1058fm.com/wp-content/uploads/2022/07/most-light.png";"https://wz.mari.co.id:1936/web_mostfm/mostfm/playlist.m3u8";"https://most1058fm.com/"
-"Indonesia";"Jakarta";"Motion Radio 97.5";"https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Logo_Motion_Radio.png/250px-Logo_Motion_Radio.png";"http://cast1.my-control-panel.com/proxy/radioso2/stream";"https://motion-jakarta.arenastreaming.com/"
-"Indonesia";"Jakarta";"Mustang FM";"https://mustang88fm.com/assets/uploads/photos/2019/02/01/x1815523mustang-logo-2019.png.pagespeed.ic.WivbfDwEJO.png";"https://wz.mari.co.id:1936/web_mustangfm/mustangfm/playlist.m3u8";
-"Indonesia";"Jakarta";"Okezone FM";"https://cdn.okezone.com/underwood/revamp/2023/tv/desktop/img/favicon.png";"http://202.147.199.98/;";
-"Indonesia";"Jakarta";"Prambors FM";"https://upload.wikimedia.org/wikipedia/id/thumb/d/d1/Prambors.svg/250px-Prambors.svg.png";"https://28093.live.streamtheworld.com/PRAMBORS_FM.mp3";
-"Indonesia";"Jakarta";"RDI Jakarta";"https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/RDI_logo.png/250px-RDI_logo.png";"http://202.147.199.99:8000/;";
-"Indonesia";"Jakarta";"RRI PRO 1";"https://rri.co.id/favicon.ico";"https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro1.mp3";
-"Indonesia";"Jakarta";"RRI PRO 2";"https://rri.co.id/favicon.ico";"https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro2.mp3";
-"Indonesia";"Jakarta";"RRI PRO 4";"https://rri.co.id/favicon.ico";"https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro4.mp3";
-"Indonesia";"Jakarta";"Sonora 92.0 Jakarta";"https://upload.wikimedia.org/wikipedia/id/thumb/0/05/Logo-Sonora.png/250px-Logo-Sonora.png";"http://cast1.my-control-panel.com/proxy/radioso1/stream";
-"Indonesia";"Jakarta";"Trax FM";"https://traxonsky.com/wp-content/uploads/2022/01/trax-new-logo-2022-03-resize.png";"http://n05.radiojar.com/rrqf78p3bnzuv.mp3?1708066600=&rj-tok=AAABjbC7yysA_pW2z0x478jZoA&rj-ttl=5";
-"Indonesia";"Jakarta";"VOI";"https://www.rri.co.id/assets/v2/img/pro6.png";"https://stream-node0.rri.co.id/streaming/25/9125/voi.mp3";
-"Indonesia";"Kepulauan Riau";"RRI Pro 1 Batam";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/25/9125/rribatampro1.mp3";
-"Indonesia";"Kepulauan Riau";"RRI Pro 2 Batam";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/25/9125/rribatampro2.mp3";
-"Indonesia";"Lampung";"Sonora 96.0 FM Lampung";"https://upload.wikimedia.org/wikipedia/id/thumb/0/05/Logo-Sonora.png/250px-Logo-Sonora.png";"https://cast1.my-control-panel.com/proxy/radios20/stream";
-"Indonesia";"Medan";"RRI Pro 1";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/11/9011/rrimedanpro1.mp3";
-"Indonesia";"Medan";"RRI Pro 2";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/11/9011/rrimedanpro2.mp3";
-"Indonesia";"Medan";"RRI Pro 4";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/11/9011/rrimedanpro4.mp3";
-"Indonesia";"Medan";"Sonora 90.4 Medan";"https://upload.wikimedia.org/wikipedia/id/thumb/0/05/Logo-Sonora.png/250px-Logo-Sonora.png";"https://cast1.my-control-panel.com/proxy/radios10/stream";
-"Indonesia";"NTB";"RRI Pro 1 Bima";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/20/9120/rribimapro1.mp3";
-"Indonesia";"NTT";"RRI Pro 1 Alor";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/41/9041/rrialorpro1.mp3";
-"Indonesia";"NTT";"RRI Pro 1 Atambua";"https://rri.co.id/favicon.ico";"https://stream-node1.rri.co.id/streaming/25/9225/rriatambuapro1.mp3";
-"Indonesia";"NTT";"RRI Pro 1 Labuan Bajo";"https://rri.co.id/favicon.ico";"https://stream-node2.rri.co.id/streaming/37/9337/rrilabuanbajopro1.mp3";
-"Indonesia";"NTT";"RRI Pro 2 Atambua";"https://rri.co.id/favicon.ico";"https://stream-node1.rri.co.id/streaming/25/9225/rriatambuapro2.mp3";
-"Indonesia";"Padang";"RRI Pro 1 Padang";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/11/9111/rripadangpro1.mp3";
-"Indonesia";"Padang";"RRI Pro 2 Padang";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/11/9111/rripadangpro2.mp3";
-"Indonesia";"Padang";"RRI Pro 4 Padang";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/11/9111/rripadangpro4.mp3";
-"Indonesia";"Palembang";"95.1 Trax FM - Palembang";"https://traxonsky.com/wp-content/uploads/2015/05/favicon.png";"http://n11.radiojar.com/qv4muvhswk8uv?rj-ttl=5&rj-tok=AAABjgoYcK4A7dwQNS-C37dtZQ";
-"Indonesia";"Palembang";"RRI PRO 1 Palembang";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/13/9013/rripalembangpro1.mp3";
-"Indonesia";"Palembang";"RRI PRO 2 Palembang";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/13/9013/rripalembangpro2.mp3";
-"Indonesia";"Palembang";"RRI PRO 4 Palembang";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/13/9013/rripalembangpro4.mp3";
-"Indonesia";"Palembang";"Radio Smart FM 101.8 - Palembang";"https://worldradiomap.com/id/images/smart.gif";"https://streamingv2.shoutcast.com/smart-palembang";
-"Indonesia";"Palembang";"Radio Sonora - Palembang 102.6 FM";"https://worldradiomap.com/id/images/sonora.gif";"https://streamingv2.shoutcast.com/sonora-palembang";
-"Indonesia";"Pangkalpinang";"Sonora 101.1 FM Pangkalpinang";"https://upload.wikimedia.org/wikipedia/id/thumb/0/05/Logo-Sonora.png/250px-Logo-Sonora.png";"https://cast2.my-control-panel.com/proxy/radios18/stream";
-"Indonesia";"Pangkalpinang";"Sonora 103.5 FM Palupi";"https://upload.wikimedia.org/wikipedia/id/thumb/0/05/Logo-Sonora.png/250px-Logo-Sonora.png";"https://cast1.my-control-panel.com/proxy/radioso8/stream";
-"Indonesia";"Pangkalpinang";"Sonora 105.9 FM Prima";"https://upload.wikimedia.org/wikipedia/id/thumb/0/05/Logo-Sonora.png/250px-Logo-Sonora.png";"https://cast2.my-control-panel.com/proxy/radioso7/stream";
-"Indonesia";"Papua";"RRI Pro 1 Biak";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/17/9117/rribiakpro1.mp3";
-"Indonesia";"Papua";"RRI Pro 1 Boven Digoel";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/36/9036/rribouvenpro1.mp3";
-"Indonesia";"Papua";"RRI Pro 2 Biak";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/17/9117/rribiakpro2.mp3";
-"Indonesia";"Pontianak";"Sonora 96.7 FM Pontianak";"https://upload.wikimedia.org/wikipedia/id/thumb/0/05/Logo-Sonora.png/250px-Logo-Sonora.png";"https://cast3.asurahosting.com/proxy/radios29/stream";
-"Indonesia";"Purwokerto";"Sonora 99.8 FM Purwokerto";"https://upload.wikimedia.org/wikipedia/id/thumb/0/05/Logo-Sonora.png/250px-Logo-Sonora.png";"https://cast3.asurahosting.com/proxy/radios24/stream";
-"Indonesia";"Semarang";"Radio Gajahmada 102.4 Semarang";"https://gajahmadafm.co.id/wp-content/uploads/2023/05/logo-GAJAHMADA-1536x285.png";"https://server.radioimeldafm.co.id/listen/gajahmadafm/gajahmadafm";
-"Indonesia";"Semarang";"Radio Imelda 104.4 Semarang";"http://radioimeldafm.co.id/wp-content/uploads/2023/09/cropped-IMELDA-e1694394901910.png";"https://server.radioimeldafm.co.id/listen/imelda/imeldafm";
-"Indonesia";"Semarang";"Radio Rasika 105.6 Semarang";"https://rasikafm.com/wp-content/uploads/2023/10/LOGO-RASIKA-2023-1.webp";"https://svara-stream.radioddns.net/rasikafm_stereo";
-"Indonesia";"Semarang";"Radio Swara 96.9 Semarang";"https://radioswarasemarangfm.co.id/wp-content/uploads/2023/05/Swara-Semarang-FM-Logo-1536x621.png";"https://server.radioimeldafm.co.id/listen/swara_semarang/swarasemarang";
-"Indonesia";"Semarang";"Radio Top 97.7 Semarang";"https://undipmaju.co.id/wp-content/uploads/2023/06/logo-pro-alma.jpg";"http://123.255.201.126:8020/proalma";
-"Indonesia";"Semarang";"Sonora 98.9 FM Semarang";"https://upload.wikimedia.org/wikipedia/id/thumb/0/05/Logo-Sonora.png/250px-Logo-Sonora.png";"https://cast3.asurahosting.com/proxy/radios30/stream";
-"Indonesia";"Solo";"Sonora 98.8 FM Solo";"https://upload.wikimedia.org/wikipedia/id/thumb/0/05/Logo-Sonora.png/250px-Logo-Sonora.png";"https://cast1.my-control-panel.com/proxy/radioso6/stream";
-"Indonesia";"Sulawesi Selatan";"RRI Pro 1 Bone";"https://rri.co.id/favicon.ico";"https://stream-node2.rri.co.id/streaming/37/9237/rribonepro1.mp3";
-"Indonesia";"Sulawesi Tenggara";"RRI Pro 1 Baubau";"https://rri.co.id/favicon.ico";"https://stream-node1.rri.co.id/streaming/37/9137/web-rribaubaupro1.mp3";
-"Indonesia";"Surabaya";"Gen 103.1 FM - Surabaya";"https://worldradiomap.com/id/images/gen.gif";"https://wz.mari.co.id:1936/web_genfmsby/gensbyic.stream/playlist.m3u8";
-"Indonesia";"Surabaya";"Hardrock 89.7 FM Surabaya";"https://upload.wikimedia.org/wikipedia/id/thumb/2/29/Logo_Hard_Rock_FM_%282014%29.png/1243px-Logo_Hard_Rock_FM_%282014%29.png";"http://stream.radiojar.com/yg8ne2v80k8uv";
-"Indonesia";"Surabaya";"Kota 88";"https://upload.wikimedia.org/wikipedia/id/d/d6/KotaFM88_1.png";"https://svara-stream.radioddns.net/surabaya_kotafm_";
-"Indonesia";"Surabaya";"Media FM Surabaya";"https://worldradiomap.com/id/images/media901.gif";"http://streaming.radiomediafm.com:8400/;";
-"Indonesia";"Surabaya";"Prambors Surabaya";"https://upload.wikimedia.org/wikipedia/id/thumb/d/d1/Prambors.svg/250px-Prambors.svg.png";"https://playerservices.streamtheworld.com/api/livestream-redirect/PRAMBORS_FMAAC.aac";
-"Indonesia";"Surabaya";"RRI Pro 1";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/18/9018/rrisurabayapro1.mp3";
-"Indonesia";"Surabaya";"RRI Pro 2";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/18/9018/rrisurabayapro2.mp3";
-"Indonesia";"Surabaya";"RRI Pro 4";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/18/9018/rrisurabayapro4.mp3";
-"Indonesia";"Surabaya";"Radio Smart FM 88.9";"https://worldradiomap.com//id/images/smart.gif";"https://streaming.brol.tech/jamendolounge";
-"Indonesia";"Surabaya";"Sonora 98.0 Surabaya";"https://upload.wikimedia.org/wikipedia/id/thumb/0/05/Logo-Sonora.png/250px-Logo-Sonora.png";"https://cast3.asurahosting.com/proxy/radios25/stream";
-"Indonesia";"Surabaya";"Suara Surabaya";"https://www.suarasurabaya.net/wp-content/uploads/2023/10/cropped-LOGO-DEFAULT.jpg.webp";"https://c5.siar.us/proxy/ssfm/stream";
-"Indonesia";"Wamena";"RRI Pro 1";"https://rri.co.id/favicon.ico";"https://stream-node1.rri.co.id/streaming/24/9224/rriwamenapro1.mp3";
-"Indonesia";"Wamena";"RRI Pro 2";"https://rri.co.id/favicon.ico";"https://stream-node1.rri.co.id/streaming/24/9224/rriwamenapro2.mp3";
-"Indonesia";"Wonogiri";"Radio Gentara Wonogiri";"https://radiogentara.com/wp-content/uploads/2024/01/GENTARA-FM-LOGO-20.png";"https://s1.gntr.net/listen/radio_gentara/gentara64";
-"Indonesia";"Yogyakarta";"Radio 89.5 JIZ FM";"https://895jizfm.com/wp-content/uploads/2021/01/logo-jiz-scaled.jpg";"https://pu.klikhost.com/proxy/jizfm/stream";
-"Indonesia";"Yogyakarta";"Retjo Buntung 99.4 FM";"https://retjobuntungfm.com/themes/radio/images/logo.png";"https://ssg.streamingmurah.com:9940/stream";
-"Indonesia";"Yogyakarta";"Sonora 97.4 FM Yogyakarta";"https://upload.wikimedia.org/wikipedia/id/thumb/0/05/Logo-Sonora.png/250px-Logo-Sonora.png";"https://cast3.asurahosting.com/proxy/radios28/stream";
-"Italy";"Rome";"Kiss Kiss +1 Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/KissKiss1.mp3";
-"Italy";"Rome";"Kiss Kiss Disco Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/kk_discoparty.mp3";
-"Italy";"Rome";"Kiss Kiss Gold Rock Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/kk_rock.mp3";
-"Italy";"Rome";"Kiss Kiss History Lounge Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/kk_history_lounge.mp3?FLID=1";
-"Italy";"Rome";"Kiss Kiss Hit Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/kk_hits.mp3";
-"Italy";"Rome";"Kiss Kiss La Notte Vola Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/kk_notte.mp3";
-"Italy";"Rome";"Kiss Kiss Latina Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/kk_latina.mp3";
-"Italy";"Rome";"Kiss Kiss San Valentino Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/kk_sanvalentino.mp3";
-"Italy";"Rome";"Kiss Kiss Sanremo Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/kk_sanremo.mp3";
-"Italy";"Rome";"Kiss Kiss Soft Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/kk_soft.mp3";
-"Italy";"Rome";"RTL 102.5 Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://streamcdne2-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/WjpMtPyNjHwj/playlist_audio.m3u8";
-"Italy";"Rome";"Rai Play Sound Rome";"https://www.raiplaysound.it//assets/img/canali/logo-rairadio1.svg";"https://radiounoest-live.akamaized.net/hls/live/2032586/radiounoest/radiounoest/radio1est_256/chunklist.m3u8";
+"Indonesia";"Jakarta";"Motion Radio 97.5";"https://motion-jakarta.arenastreaming.com/img/logo.png";"http://cast1.my-control-panel.com/proxy/radioso2/stream";"https://motion-jakarta.arenastreaming.com/"
+"Indonesia";"Jakarta";"Mustang 88 FM";"https://mustang88fm.com/assets/uploads/photos/2019/02/01/x1815523mustang-logo-2019.png.pagespeed.ic.WivbfDwEJO.png";"https://wz.mari.co.id:1936/web_mustangfm/mustangfm/playlist.m3u8";"https://mustang88fm.com/"
+"Indonesia";"Jakarta";"Okezone FM";"https://cdn.okezone.com/underwood/revamp/2023/tv/desktop/img/favicon.png";"http://202.147.199.98/;";"https://digital.okezone.com/"
+"Indonesia";"Jakarta";"Prambors 102.2 FM";"https://prambors.live/logo-prambors.png";"https://stream.rcs.revma.com/h77wwp48kxcwv";"https://prambors.live/"
+"Indonesia";"Jakarta";"RDI 97.1 FM";"https://images.noiceid.cc/catalog/content-1692812338026";"http://202.147.199.99:8000/";"https://open.noice.id/"
+"Indonesia";"Jakarta";"RRI PRO 1";"https://rri.co.id/favicon.ico";"https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro1.mp3";"https://rri.co.id/"
+"Indonesia";"Jakarta";"RRI PRO 2";"https://rri.co.id/favicon.ico";"https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro2.mp3";"https://rri.co.id/"
+"Indonesia";"Jakarta";"RRI PRO 4";"https://rri.co.id/favicon.ico";"https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro4.mp3";"https://rri.co.id/"
+"Indonesia";"Jakarta";"Sonora 92.0 Jakarta";"https://upload.wikimedia.org/wikipedia/id/thumb/0/05/Logo-Sonora.png/250px-Logo-Sonora.png";"https://sonora-radio.arenastreaming.com/8130/stream";"https://www.sonora.co.id/"
+"Indonesia";"Jakarta";"VOI";"https://www.rri.co.id/assets/v2/img/pro6.png";"https://stream-node0.rri.co.id/streaming/25/9125/voi.mp3";"https://rri.co.id/"
+"Indonesia";"Kepulauan Riau";"RRI Pro 1 Batam";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/25/9125/rribatampro1.mp3";"https://rri.co.id/"
+"Indonesia";"Kepulauan Riau";"RRI Pro 2 Batam";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/25/9125/rribatampro2.mp3";"https://rri.co.id/"
+"Indonesia";"Medan";"RRI Pro 1";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/11/9011/rrimedanpro1.mp3";"https://rri.co.id/"
+"Indonesia";"Medan";"RRI Pro 2";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/11/9011/rrimedanpro2.mp3";"https://rri.co.id/"
+"Indonesia";"Medan";"RRI Pro 4";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/11/9011/rrimedanpro4.mp3";"https://rri.co.id/"
+"Indonesia";"NTB";"RRI Pro 1 Bima";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/20/9120/rribimapro1.mp3";"https://rri.co.id/"
+"Indonesia";"NTT";"RRI Pro 1 Alor";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/41/9041/rrialorpro1.mp3";"https://rri.co.id/"
+"Indonesia";"NTT";"RRI Pro 1 Atambua";"https://rri.co.id/favicon.ico";"https://stream-node1.rri.co.id/streaming/25/9225/rriatambuapro1.mp3";"https://rri.co.id/"
+"Indonesia";"NTT";"RRI Pro 1 Labuan Bajo";"https://rri.co.id/favicon.ico";"https://stream-node2.rri.co.id/streaming/37/9337/rrilabuanbajopro1.mp3";"https://rri.co.id/"
+"Indonesia";"NTT";"RRI Pro 2 Atambua";"https://rri.co.id/favicon.ico";"https://stream-node1.rri.co.id/streaming/25/9225/rriatambuapro2.mp3";"https://rri.co.id/"
+"Indonesia";"Padang";"RRI Pro 1 Padang";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/11/9111/rripadangpro1.mp3";"https://rri.co.id/"
+"Indonesia";"Padang";"RRI Pro 2 Padang";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/11/9111/rripadangpro2.mp3";"https://rri.co.id/"
+"Indonesia";"Padang";"RRI Pro 4 Padang";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/11/9111/rripadangpro4.mp3";"https://rri.co.id/"
+"Indonesia";"Palembang";"RRI PRO 1 Palembang";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/13/9013/rripalembangpro1.mp3";"https://rri.co.id/"
+"Indonesia";"Palembang";"RRI PRO 2 Palembang";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/13/9013/rripalembangpro2.mp3";"https://rri.co.id/"
+"Indonesia";"Palembang";"RRI PRO 4 Palembang";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/13/9013/rripalembangpro4.mp3";"https://rri.co.id/"
+"Indonesia";"Papua";"RRI Pro 1 Biak";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/17/9117/rribiakpro1.mp3";"https://rri.co.id/"
+"Indonesia";"Papua";"RRI Pro 1 Boven Digoel";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/36/9036/rribouvenpro1.mp3";"https://rri.co.id/"
+"Indonesia";"Papua";"RRI Pro 2 Biak";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/17/9117/rribiakpro2.mp3";"https://rri.co.id/"
+"Indonesia";"Semarang";"Radio Gajahmada 102.4 FM Semarang";"https://gajahmadafm.co.id/wp-content/uploads/2023/05/logo-GAJAHMADA-1536x285.png";"https://server.radioimeldafm.co.id/listen/gajahmadafm/gajahmadafm";"https://gajahmadafm.co.id/"
+;"Semarang";"Radio Imelda 104.4 FM Semarang";"https://radioimeldafm.co.id/wp-content/uploads/2026/10/cropped-IMELDA-e1694394901910.png";"https://server.radioimeldafm.co.id/listen/imeldafm/imeldafm";"https://radioimeldafm.co.id/"
+"Indonesia";"Semarang";"Radio Rasika 105.6 Semarang";"https://rasikafm.com/wp-content/uploads/2023/10/LOGO-RASIKA-2023-1.webp";"https://svara-stream.radioddns.net/rasikafm_stereo";"https://rasikafm.com"
+"Indonesia";"Semarang";"Radio Swara 96.9 Semarang";"https://radioswarasemarangfm.co.id/wp-content/uploads/2023/05/Swara-Semarang-FM-Logo-1536x621.png";"https://server.radioimeldafm.co.id/listen/swara_semarang/swarasemarang";"https://radioswarasemarangfm.co.id"
+"Indonesia";"Semarang";"Radio Top 97.7 Semarang";"https://undipmaju.co.id/wp-content/uploads/2023/06/logo-pro-alma.jpg";"http://123.255.201.126:8020/proalma";"https://undipmaju.co.id/"
+"Indonesia";"Sulawesi Selatan";"RRI Pro 1 Bone";"https://rri.co.id/favicon.ico";"https://stream-node2.rri.co.id/streaming/37/9237/rribonepro1.mp3";"https://rri.co.id/"
+"Indonesia";"Sulawesi Tenggara";"RRI Pro 1 Baubau";"https://rri.co.id/favicon.ico";"https://stream-node1.rri.co.id/streaming/37/9137/web-rribaubaupro1.mp3";"https://rri.co.id/"
+"Indonesia";"Surabaya";"Kota 88.1 FM";"https://kotafmsurabaya.id/wp-content/uploads/2020/08/MENTAHAN-LOGO-KOTAFM.png";"https://svara-stream.radioddns.net/surabaya_kotafm_";"https://kotafmsurabaya.id/"
+"Indonesia";"Surabaya";"RRI Pro 1";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/18/9018/rrisurabayapro1.mp3";"https://rri.co.id/"
+"Indonesia";"Surabaya";"RRI Pro 2";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/18/9018/rrisurabayapro2.mp3";"https://rri.co.id/"
+"Indonesia";"Surabaya";"RRI Pro 4";"https://rri.co.id/favicon.ico";"https://stream-node0.rri.co.id/streaming/18/9018/rrisurabayapro4.mp3";"https://rri.co.id/"
+"Indonesia";"Surabaya";"Suara 100 FM Surabaya";"https://www.suarasurabaya.net/wp-content/uploads/2023/10/cropped-LOGO-DEFAULT.jpg.webp";"https://c5.siar.us/proxy/ssfm/stream";"https://www.suarasurabaya.net/"
+"Indonesia";"Wamena";"RRI Pro 1";"https://rri.co.id/favicon.ico";"https://stream-node1.rri.co.id/streaming/24/9224/rriwamenapro1.mp3";"https://rri.co.id/"
+"Indonesia";"Wamena";"RRI Pro 2";"https://rri.co.id/favicon.ico";"https://stream-node1.rri.co.id/streaming/24/9224/rriwamenapro2.mp3";"https://rri.co.id/"
+"Indonesia";"Wonogiri";"Radio Gentara 107.1 FM Wonogiri";"https://radiogentara.com/wp-content/uploads/2024/01/GENTARA-FM-LOGO-20.png";"https://s1.gntr.net/listen/radio_gentara/gentara64";"https://radiogentara.com/"
+"Indonesia";"Yogyakarta";"Radio JIZ 89.5 FM";"https://895jizfm.com/wp-content/uploads/2021/01/logo-jiz-scaled.jpg";"https://pu.klikhost.com/proxy/jizfm/stream";"https://jizfm.com/"
+"Indonesia";"Yogyakarta";"Retjo Buntung 99.4 FM";"https://retjobuntungfm.com/themes/radio/images/logo.png";"https://ssg.streamingmurah.com:9940/stream";"https://retjobuntungfm.com/"
+"Italy";"Rome";"Kiss Kiss +1 Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/KissKiss1.mp3";"https://kisskiss.it/"
+"Italy";"Rome";"Kiss Kiss Disco Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/kk_discoparty.mp3";"https://kisskiss.it/"
+"Italy";"Rome";"Kiss Kiss Gold Rock Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/kk_rock.mp3";"https://kisskiss.it/"
+"Italy";"Rome";"Kiss Kiss History Lounge Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/kk_history_lounge.mp3?FLID=1";"https://kisskiss.it/"
+"Italy";"Rome";"Kiss Kiss Hit Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/kk_hits.mp3";"https://kisskiss.it/"
+"Italy";"Rome";"Kiss Kiss La Notte Vola Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/kk_notte.mp3";"https://kisskiss.it/"
+"Italy";"Rome";"Kiss Kiss Latina Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/kk_latina.mp3";"https://kisskiss.it/"
+"Italy";"Rome";"Kiss Kiss San Valentino Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/kk_sanvalentino.mp3";"https://kisskiss.it/"
+"Italy";"Rome";"Kiss Kiss Sanremo Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/kk_sanremo.mp3";"https://kisskiss.it/"
+"Italy";"Rome";"Kiss Kiss Soft Rome";"https://kisskiss.it/wp-content/uploads/2021/02/logo_kisskiss.png";"https://kk.fluidstream.eu/kk_soft.mp3";"https://kisskiss.it/"
 "Japan";"Tokyo";"J-Pop Powerplay Tokyo";"https://static.mytuner.mobi/media/tvos_radios/3lstl6zfgcbx.png";"https://kathy.torontocast.com:3560/;";
-"Korea, Republic of";"Seoul";"Mapo FM 100.7 Seoul";"https://contents.sixshop.com/uploadedFiles/53441/default/image_1668746131376.png";"http://onair.mapofm.net/mapofm";
-"Korea, Republic of";"Seoul";"TBS 95.1 Seoul";"https://tbs.seoul.kr/common/images/gnb/logo.png";"https://cdnefm.tbs.seoul.kr/tbs/_definst_/tbs_efm_web_360.smil/chunklist_b414000.m3u8";
-"Lao People's Democratic Republic";"Vientiane";"Lao National Radio 103.7";"https://lnr.org.la/wp-content/uploads/2021/02/Radio-Logo-lnr01-150x150.png";"https://radio.lnr.org.la/fm103";
-"Lao People's Democratic Republic";"Vientiane";"Lao National Radio 94.7";"https://lnr.org.la/wp-content/uploads/2021/02/Radio-Logo-lnr01-150x150.png";"https://radio.lnr.org.la/am";
-"Libya";"Tripoli";"Lebda FM Tripoli";"https://www.rtvlebda.com/images/mainbox.png";"http://audio1.meway.tv/tunein/lebda.ram";
-"Malaysia";"Kuala Lumpur";"Serawak Kuala Lumpur";"https://rtm-images.glueapi.io/560x0/radio-asset/SARAWAK_FM.png";"https://22273.live.streamtheworld.com/SARAWAK_FMAAC.aac?dist=triton-widget";
-"Netherlands, Kingdom of the";"Amsterdam";"Radio 10 90.1 Amsterdam";"https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Radio_10_logo_2019.svg/1200px-Radio_10_logo_2019.svg.png";"https://25633.live.streamtheworld.com/RADIO10.mp3?dist=radio10_web&ttag=talpa_consent:1&gdpr=1";
-"Netherlands, Kingdom of the";"Amsterdam";"Vibe 93.3 Amsterdam";"https://www.viberadio.nl/tmp/images/default.png";"https://stream.viberadio.nl/viberadio";
-"Palestine, State of";"Jerusalem";"כאן ב";"https://fm1.co.il/assets/stations/kan-b.png";"http://22603.live.streamtheworld.com/KAN_BET.mp3";
-"Paraguay";"Asunción";"Aspen 102.7 FM Asunción";"https://www.radioaspen.com.py/wp-content/uploads/2021/02/aspenlogo.png";"https://rds3.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8?k=5576f5e321e9cb781cb200e3c0d3bbd6987fcf8865762e8c0c6c6aab7452ec28&exp=1710262148";
-"Paraguay";"Asunción";"Radio 1º de Marzo 780 AM Asunción";"https://megacadena.com.py/images/780h.png";"https://rds3.desdeparaguay.net/mov780/mov780.stream/playlist.m3u8";
-"Paraguay";"Asunción";"Radio Canal 100 Asunción";"https://megacadena.com.py/images/100h.png";"https://rds3.desdeparaguay.net/movcanal100/movcanal100.stream/playlist.m3u8";
-"Paraguay";"Asunción";"Radio Cáritas 680 AM";"https://www.caritas.com.py/wp-content/uploads/2022/04/l1.jpg";"https://caritas.netvision.com.py:9000/680AM";
-"Paraguay";"Asunción";"Radio Cáritas FM";"https://www.caritas.com.py/wp-content/uploads/2022/04/l2.jpg";"https://caritas.netvision.com.py:9001/caritasfm";
-"Paraguay";"Asunción";"Radio Latina 97.1 FM";"https://megacadena.com.py/images/971h.png";"https://rds3.desdeparaguay.net/movlatina/movlatina.stream/playlist.m3u8";
-"Paraguay";"Asunción";"Romance 104.5 Asunción";"https://megacadena.com.py/images/Romah.png";"https://rds3.desdeparaguay.net/movromance/movromance.stream/playlist.m3u8";
-"Paraguay";"Asunción";"Venus FM Asunción";"https://www.venus.com.py/player/playlisaspen/img/venus.png";"https://tigocloud.desdeparaguay.net/movvenus/movvenus.stream/playlist.m3u8";
-"Peru";"Lima";"Radio Disney FM 104.7 Lima";"https://pe.radiodisney.com/_next/static/media/LogoPlayer.217fc174.png";"https://27283.live.streamtheworld.com/DISNEY_PER_LMAAC/HLS/7da4831f-0bf5-4348-84a1-44072b5cb8c1/0/playlist.m3u8";
-"Peru";"Lima";"Radio Filarmonia 102.7 Lima";"http://www.filarmonia.org/favicon.ico";"https://c22.radioboss.fm:8100/stream";
-"Peru";"Lima";"Radio Nueva Q Lima";"https://mmo.aiircdn.com/766/643805bf42ae5.png";"https://playerservices.streamtheworld.com/api/livestream-redirect/CRP_NQAAC.aac?csegid=1010&dist=1010&_=484651";
-"Philippines";"Manila";"DWQZ FM Manila";"http://www.979homeradio.com/wp-content/uploads/2018/09/cropped-LOGO-1024PNG.png";"https://hrmanila.radioca.st/stream?1709795961758";
-"Philippines";"Manila";"Yes The Best";"https://worldradiomap.com/ph/images/yes.gif";"https://s2.radio.co/sa85100da7/listen";
-"Poland";"Warsaw";"Eska 2 Warsaw";"https://dwa.eska.pl/media/dwa.eska/desktop/images/ESKA2-stroke.svg";"https://radio.stream.smcdn.pl/timeradio-p/1380-1.aac/playlist.m3u8";
-"Poland";"Warsaw";"Radio Poland Warsaw";"https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Polskie_Radio_dla_Zagranicy_logo.svg/500px-Polskie_Radio_dla_Zagranicy_logo.svg.png";"https://stream85.polskieradio.pl/pr5/pr5.sdp/playlist.m3u8";
-"Poland";"Warsaw";"Vox Warsaw";"https://player.voxfm.pl/media/voxfm/desktop/images/LogoVoxFM-2024.svg";"https://radio.stream.smcdn.pl/timeradio-p/3990-1.aac/playlist.m3u8";
-"Russian Federation";"Moscow DC";"Radio Русское Радио";"https://rusradio.ru/uploads/84/db/5db92d6cc2808fa2fc14adec1892.png";"https://rusradio.hostingradio.ru/rusradio96.aacp";
-"Singapore";"Singapore";"88.3 Jia FM";"https://worldradiomap.com/sg/images/883jia.gif";"https://playerservices.streamtheworld.com/api/livestream-redirect/883JIA.mp3";
-"Singapore";"Singapore";"CNA 938";"https://www.channelnewsasia.com/sites/default/themes/mc_cna_theme/images/logo.svg";"https://22253.live.streamtheworld.com/938NOW.mp3";
-"Singapore";"Singapore";"Gold 905 - Singapore 90.5 FM";"https://worldradiomap.com/sg/images/gold905.gif";"https://playerservices.streamtheworld.com/api/livestream-redirect/GOLD905.mp3";
-"Singapore";"Singapore";"Money FM 89.3";"https://worldradiomap.com/sg/images/money.gif";"https://playerservices.streamtheworld.com/api/livestream-redirect/MONEY_893.mp3?dist=worldradiomap";
-"Singapore";"Singapore";"Oli 968";"https://www.tamilradios.com/assets/img/radio-logos/olisg.jpg";"https://22283.live.streamtheworld.com/938NOW_PREM.aac";
-"Singapore";"Singapore";"One FM 91.3 - Singapore";"https://worldradiomap.com/sg/images/onefm.gif";"https://playerservices.streamtheworld.com/api/livestream-redirect/ONE_FM_913.mp3?dist=worldradiomap";
-"Singapore";"Singapore";"Ria 89.7 FM - Singapura";"https://worldradiomap.com/sg/images/ria897.gif";"https://playerservices.streamtheworld.com/api/livestream-redirect/RIA897FM.mp3";
-"Singapore";"Singapore";"Symphony 92.4 FM - Singapore";"https://worldradiomap.com/sg/images/onefm.gif";"https://playerservices.streamtheworld.com/api/livestream-redirect/SYMPHONY924.mp3";
-"Slovakia";"Bratislava";"Best 88.0 FM Bratislava";"https://bestfm.sk/wp-content/uploads/2021/09/logo_transparent.png";"https://stream3.bestfm.sk:8000/160.aac";
-"Slovakia";"Bratislava";"RTVS 89.3 FM Live Bratislava";"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Rozhlas_a_telev%C3%ADzia_Slovenska_Logo_%282011-present%29.svg/500px-Rozhlas_a_telev%C3%ADzia_Slovenska_Logo_%282011-present%29.svg.png";"https://icecast.stv.livebox.sk/fm_128.mp3";
-"Slovakia";"Bratislava";"Radio Sity 89.7 Bratislava";"https://radiosity.sk/wp-content/uploads/2021/11/Logo-horne-menu.svg";"https://lel.com/link/to/stream.m3u";
-"Switzerland";"Bern";"Energy 101.0 Bern";"https://cdn.energy.ch/energych-broadcast/covers/channels/logo_v2_bern_1638178870.svg";"https://energyzuerich.ice.infomaniak.ch/energyzuerich-low.mp3";
-"Switzerland";"Bern";"Radio Swiss Classic Bern";"https://www.radioswissclassic.ch/assets/logos/favicons/rsc-favicon-c18b65b6a116a4d6d56bbd9673fa31f9.ico";"https://stream.srg-ssr.ch/m/rsc_de/mp3_128";
-"Switzerland";"Bern";"Radio Zürisee 107.4 Bern";"https://www.radiozuerisee.ch/assets/favicons/android-icon-192x192.png";"https://mp3.radio.ch/radiozuerisee64k";
-"Ukraine";"Kyiv";"Kiss FM";"https://www.kissfm.ua/static/img/kissfm_bigger_logo_top.png";"https://online.kissfm.ua/KissFM_Ukr";
-"Ukraine";"Kyiv";"Nashe Radio Наше Радио Киев";"https://www.nasheradio.ua/static/img/main/logo_newslogan_site.png";"https://online.nasheradio.ua/NasheRadio";
-"Ukraine";"Kyiv";"Radio Melodiya FM Мелодія FM";"https://www.melodiafm.ua/static/img/header/new_logo.png";"https://online.melodiafm.ua/MelodiaFM";
-"United Kingdom of Great Britain and Northern Ireland";"London";"Solar Radio London";"https://solarradio.net/wp-content/uploads/2020/04/proposed-solar-logo-small.jpg";"https://listen-msmn.sharp-stream.com/solarlow.mp3";
-"United States of America";"New York";"Fickle 93.3 New York";"https://cdnrf.securenetsystems.net/file_radio/stations_large/WFKL/v5/logo.png";"https://ice23.securenetsystems.net/WFKL?playSessionID=36BCF5FA-E34A-1AD7-115D74D1C1978C13";
-"United States of America";"New York";"WNYC 93.9 FM / AM 820";"https://media.wnyc.org/i/500/500/c/80/1/wnyc_2_1.png";"https://fm939.wnyc.org/wnycfm?nyprBrowserId=56687f683a678000";
-"United States of America";"New York";"WNYC New Standards";"https://media.wnyc.org/i/1400/1400/c/80/2019/08/new-standards.png";"https://tjc.wnyc.org/js-stream.aac?nyprBrowserId=56687f683a678000";
-"United States of America";"New York";"WQXR-FM 105.9 New York";"https://media.wnyc.org/static/img/favicon_wqxr.ico";"https://stream.wqxr.org/wqxr-web?nyprBrowserId=27c7e09421757600";
-"United States of America";"San Francisco";"Air 1 San Francisco";"https://www.air1.com/_next/static/media/air1-logo-tagline.e0d0b406.svg";"https://emf-seg001029.cdnstream1.com/seg001029-h128/playlist.m3u8";
-"United States of America";"Washington DC";"NPR";"https://media.npr.org/chrome_svg/npr-logo.svg";"https://npr-ice.streamguys1.com/live.mp3";
-"United States of America";"Washington DC";"Soul.US Washington";"https://soulradio.us/soulradio.us_512.png";"https://listen.soulradio.us/us";
-"United States of America";"Washington DC";"WHUR 96.3";"https://whur.com/wp-content/uploads/sites/25/2025/03/logo_whur.png";"https://whur-das.cdnstream1.com/7028_48k.aac?listenerId=5c7f68666f4ceaa667b5b281577056db&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1710345059";
-"United States of America";"Washington DC";"WPFW 83.9 Washington";"https://images.squarespace-cdn.com/content/v1/62e6d591fbd0f929e5e278f6/f4c33a50-e7e5-4830-806d-6d4864bae1f7/Sans+titre.png";"https://streams.pacifica.org:9000/wpfw_128";
+"Malaysia";"Kuala Lumpur";"Serawak 88.9 FM Kuala Lumpur";"https://rtm-images.glueapi.io/560x0/radio-asset/SARAWAK_FM.png";"https://22273.live.streamtheworld.com/SARAWAK_FMAAC.aac?dist=triton-widget";"https://rtmklik.rtm."
+"Netherlands, Kingdom of the";"Amsterdam";"Radiofrequenties Radio 10";"https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Radio_10_logo_2019.svg/1200px-Radio_10_logo_2019.svg.png";"https://25633.live.streamtheworld.com/RADIO10.mp3?dist=radio10_web&ttag=talpa_consent:1&gdpr=1";"https://www.radio10.nl/"
+"Netherlands, Kingdom of the";"Amsterdam";"Vibe 93.3 Amsterdam";"https://www.viberadio.nl/tmp/images/default.png";"https://stream.viberadio.nl/viberadio";"https://viberadio.nl/"
+"Palestine, State of";"Jerusalem";"כאן ב";"https://fm1.co.il/assets/stations/kan-b.png";"http://22603.live.streamtheworld.com/KAN_BET.mp3";"https://fm1.co.il/"
+"Paraguay";"Asunción";"Aspen 102.7 FM Asunción";"https://www.radioaspen.com.py/wp-content/uploads/2021/02/aspenlogo.png";"https://rds3.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8?k=5576f5e321e9cb781cb200e3c0d3bbd6987fcf8865762e8c0c6c6aab7452ec28&exp=1710262148";"https://www.radioaspen.com.py/"
+"Paraguay";"Asunción";"Radio Cáritas 680 AM";"https://www.caritas.com.py/wp-content/uploads/2022/04/l1.jpg";"https://caritas.netvision.com.py:9000/680AM";"https://www.caritas.com.py"
+"Paraguay";"Asunción";"Radio Cáritas FM";"https://www.caritas.com.py/wp-content/uploads/2022/04/l2.jpg";"https://caritas.netvision.com.py:9001/caritasfm";"https://www.caritas.com.py"
+"Paraguay";"Asunción";"Venus FM Asunción";"https://www.venus.com.py/player/playlisaspen/img/venus.png";"https://tigocloud.desdeparaguay.net/movvenus/movvenus.stream/playlist.m3u8";"https://www.venus.com.py/"
+"Peru";"Lima";"Radio Filarmonia 102.7 Lima";"https://www.filarmonia.org/images/Cabeceras_Filarmonia_01bannerFans.png";"https://c22.radioboss.fm:8100/stream";"https://www.filarmonia.org/"
+"Philippines";"Manila";"DWQZ 97.9 FM Manila";"https://images.zeno.fm/hbFD43kxPsjD5pDSpBMzbP-lCmFAvem2QLp1FrtcVPs/rs:fill:152:152/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvOTFlNzQwZjMtMWNkMS00MTA3LWE5MGMtMjM1YzMyMDYwZWJmL2ltYWdlLz91PTE3Njk2ODg4NzgwMDA";"https://hrmanila.radioca.st/stream?1709795961758";"https://zeno.fm/radio/97-9-home-radio-manila-dwqz/"
+"Russian Federation";"Moscow DC";"Radio Русское Радио";"https://rusradio.ru/uploads/84/db/5db92d6cc2808fa2fc14adec1892.png";"https://rusradio.hostingradio.ru/rusradio96.aacp";"https://rusradio.ru/"
+"Singapore";"Singapore";"Jia 88.3 FM";"https://worldradiomap.com/sg/images/883jia.gif";"https://playerservices.streamtheworld.com/api/livestream-redirect/883JIA.mp3";"https://radiosingapore.org/883-jia/"
+"Singapore";"Singapore";"Gold 905 – 90.5 FM";"https://worldradiomap.com/sg/images/gold905.gif";"https://playerservices.streamtheworld.com/api/livestream-redirect/GOLD905.mp3";"https://radiosingapore.org/gold-90-5-fm/"
+"Singapore";"Singapore";"Money 89.3 FM";"https://worldradiomap.com/sg/images/money.gif";"https://playerservices.streamtheworld.com/api/livestream-redirect/MONEY_893.mp3?dist=worldradiomap";"https://radiosingapore.org/money-89-3/"
+"Singapore";"Singapore";"One 91.3 FM";"https://cdn.instant.audio/images/logos/radiosingapore-org/one-fm.png";"https://playerservices.streamtheworld.com/api/livestream-redirect/ONE_FM_913.mp3?dist=worldradiomap";"https://radiosingapore.org/one-fm/"
+"Singapore";"Singapore";"Ria 89.7 FM";"https://cdn.instant.audio/images/logos/radiosingapore-org/ria.png";"https://playerservices.streamtheworld.com/api/livestream-redirect/RIA897FM.mp3";"https://radiosingapore.org/ria/"
+"Singapore";"Singapore";"Symphony 92.4 FM";"https://cdn.instant.audio/images/logos/radiosingapore-org/symphony.png";"https://playerservices.streamtheworld.com/api/livestream-redirect/SYMPHONY924.mp3";"https://radiosingapore.org/symphony/"
+"Slovakia";"Bratislava";"Best 88.0 FM Bratislava";"https://bestfm.sk/wp-content/uploads/2021/09/logo_transparent.png";"https://stream3.bestfm.sk:8000/160.aac";"https://bestfm.sk/"
+"Slovakia";"Bratislava";"RTVS 89.3 FM Live Bratislava";"https://www.stvr.sk/media/images/STVR.png";"https://icecast.stv.livebox.sk/fm_128.mp3";"https://fm.stvr.sk/"
+"Switzerland";"Bern";"Energy 101.0 Bern";"https://cdn.energy.ch/energych-broadcast/covers/channels/logo_v2_bern_1638178870.svg";"https://energyzuerich.ice.infomaniak.ch/energyzuerich-low.mp3";"https://energy.ch"
+"Switzerland";"Bern";"Radio Swiss Classic Bern";"https://www.radioswissclassic.ch/_nuxt/img/rsc-logo-claim-desktop.520c5d8.png";"https://stream.srg-ssr.ch/m/rsc_de/mp3_128";"https://www.radioswissclassic.ch/"
+"Switzerland";"Bern";"Radio Zürisee 107.4 Bern";"https://www.radiozuerisee.ch/assets/favicons/android-icon-192x192.png";"https://mp3.radio.ch/radiozuerisee64k";"https://www.radiozuerisee.ch"
+"Ukraine";"Kyiv";"Kiss FM";"https://www.kissfm.ua/static/img/kissfm_bigger_logo_top.png";"https://online.kissfm.ua/KissFM_Ukr";"https://www.kissfm.ua/"
+"Ukraine";"Kyiv";"Nashe Radio Наше Радио Киев";"https://www.nasheradio.ua/static/img/main/logo_newslogan_site.png";"https://online.nasheradio.ua/NasheRadio";"https://www.nasheradio.ua/"
+"Ukraine";"Kyiv";"Radio Melodiya FM Мелодія FM";"https://www.melodiafm.ua/static/img/header/new_logo.png";"https://online.melodiafm.ua/MelodiaFM";"https://www.melodiafm.ua"
+"United Kingdom of Great Britain and Northern Ireland";"London";"Solar Radio London";"https://solarradio.net/wp-content/uploads/2020/04/proposed-solar-logo-small.jpg";"https://listen-msmn.sharp-stream.com/solarlow.mp3";"https://solarradio.net/"
+"United States of America";"New York";"Fickle 93.3 New York";"https://cdnrf.securenetsystems.net/file_radio/stations_large/WFKL/v5/logo.png";"https://ice23.securenetsystems.net/WFKL?playSessionID=36BCF5FA-E34A-1AD7-115D74D1C1978C13";"https://fickle933.com/"
+"United States of America";"New York";"WNYC 93.9 FM / AM 820";"https://media.wnyc.org/i/500/500/c/80/1/wnyc_2_1.png";"https://fm939.wnyc.org/wnycfm?nyprBrowserId=56687f683a678000";"https://wnyc.org/live"
+"United States of America";"New York";"WQXR-FM 105.9 New York";"https://media.wnyc.org/static/img/favicon_wqxr.ico";"https://stream.wqxr.org/wqxr-web?nyprBrowserId=27c7e09421757600";"https://www.wqxr.org/"
+"United States of America";"Washington DC";"NPR";"https://media.npr.org/chrome_svg/npr-logo.svg";"https://npr-ice.streamguys1.com/live.mp3";"https://www.npr.org/"
+"United States of America";"Washington DC";"Soul.US Washington";"https://soulradio.us/soulradio.us_512.png";"https://listen.soulradio.us/us";"https://soulradio.us/"
+"United States of America";"Washington DC";"WHUR 96.3 FM";"https://whur.com/wp-content/uploads/sites/25/2025/03/logo_whur.png";"https://whur-das.cdnstream1.com/7028_48k.aac?listenerId=5c7f68666f4ceaa667b5b281577056db&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1710345059";"https://whur.com/"
+"United States of America";"Washington DC";"WPFW 83.9 FM Washington";"https://images.squarespace-cdn.com/content/v1/62e6d591fbd0f929e5e278f6/f4c33a50-e7e5-4830-806d-6d4864bae1f7/Sans+titre.png";"https://streams.pacifica.org:9000/wpfw_128";"https://www.wpfwdc.org/"
