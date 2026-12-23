@@ -10,7 +10,7 @@ Note:
 
 if you have request for a new radio station, or reporting broken link radio station, put it in issuea. we are trying to solved it, and once more, we are sorry for slow response. 
 
-The application use this can be found at google playstore https://play.google.com/store/apps/details?id=com.dedetok.radiowalkman&pcampaignid=web_share
+The application use this can be found at google playstore https://play.google.com/store/apps/details?id=com.dedetok.radiointernet&pcampaignid=web_share
 
 Thank you.
 
