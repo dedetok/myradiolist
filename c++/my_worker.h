@@ -7,12 +7,15 @@
 #include <QMimeDatabase>
 #include <QDebug>
 #include <vlc/vlc.h>
-
 #include <atomic>
-#include <chrono>
 #include <cstdarg>
 #include <cstdio>
 #include <string>
+#include <QNetworkAccessManager>
+#include <QNetworkRequest>
+#include <QNetworkReply>
+#include <QObject>
+#include <QEventLoop>
 
 struct MyRadio {
     QString country;
@@ -114,19 +117,29 @@ protected:
 private:
     bool checkURLImage(const std::string &url)
     {
-        const QUrl qurl(QString::fromStdString(url), QUrl::StrictMode);
-        if (!qurl.isValid() || qurl.isRelative()) return false;
+        QNetworkAccessManager manager;
 
-        const QString scheme = qurl.scheme().toLower();
-        if (scheme != QLatin1String("http") && scheme != QLatin1String("https")) return false;
-        if (qurl.host().isEmpty()) return false;
+        QNetworkRequest request(QUrl(QString::fromStdString(url)));
 
-        const QString path = qurl.path();
-        if (path.isEmpty() || path.endsWith(QLatin1Char('/'))) return false;
+        QNetworkReply *reply = manager.head(request);
 
-        QMimeDatabase mimeDb;
-        const QMimeType mime = mimeDb.mimeTypeForFile(path, QMimeDatabase::MatchExtension);
-        return mime.isValid() && mime.name().startsWith(QLatin1String("image/"));
+        QEventLoop loop;
+
+        QObject::connect(reply, &QNetworkReply::finished,
+                         &loop, &QEventLoop::quit);
+
+        loop.exec();
+
+        QString contentType = reply->header(
+                                       QNetworkRequest::ContentTypeHeader
+                                       ).toString();
+
+        bool result = reply->error() == QNetworkReply::NoError
+                      && contentType.startsWith("image/");
+
+        reply->deleteLater();
+
+        return result;
     }
 
     bool checkURLStream(const std::string &url)
@@ -137,6 +150,11 @@ private:
             "--aout=dummy",
             "--verbose=2"
         };
+        libvlc_instance_t *inst = libvlc_new(3, vlc_args);
+        if (!inst) {
+            qCritical() << "Failed to initialize libVLC.";
+            return false;
+        }
         */
         const char *vlc_args[] = {
             "--no-video",
@@ -144,7 +162,7 @@ private:
             "--quiet",        // or "--verbose=0" (errors only), "--verbose=1" (warnings + errors)
             "--no-stats"
         };
-        libvlc_instance_t *inst = libvlc_new(3, vlc_args);
+        libvlc_instance_t *inst = libvlc_new(4, vlc_args);
         if (!inst) {
             qCritical() << "Failed to initialize libVLC.";
             return false;
